@@ -147,6 +147,7 @@ g++ -O2 -s -municode -static -static-libgcc -static-libstdc++ -o DX11Fix.exe dx1
 ## 贡献者
 
 - [OiiOiAi](https://github.com/OiiOiAi) — 项目发起、真机测试与发布
+- **DeepSeek** — AI 助手参与：故障排查定位、D3D11On12 包装与 `DX11Fix` 工具实现、README 与文档撰写
 
 ## License
 
