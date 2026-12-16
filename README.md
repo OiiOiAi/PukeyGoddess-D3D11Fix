@@ -144,6 +144,10 @@ g++ -O2 -s -municode -static -static-libgcc -static-libstdc++ -o DX11Fix.exe dx1
 - 微软 D3D11On12 / Direct3D12 Agility SDK
 - Steam 社区同症状讨论帖（DXVK 绕过方案）
 
+## 贡献者
+
+- [OiiOiAi](https://github.com/OiiOiAi) — 项目发起、真机测试与发布
+
 ## License
 
 [MIT](LICENSE) © 2026 OiiOiAi
